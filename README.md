@@ -12,7 +12,7 @@ Technical presentation for the course Team Project - IT, University of Vistula. 
 ## Links
 
 - Repository: https://github.com/vistula-team-project-73405/presentation-ai-agents-tool-calling
-- Video (YouTube): https://www.youtube.com/watch?v=U9KpK0InXMg
+- Video (YouTube): https://www.youtube.com/watch?v=n1NbV1Bu8rg
 - Presentation (PPTX): https://github.com/vistula-team-project-73405/presentation-ai-agents-tool-calling/blob/main/presentation.pptx
 
 ## Learning objectives
